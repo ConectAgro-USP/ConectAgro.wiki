@@ -8,7 +8,7 @@
 | Front-end | React, TypeScript, Vite, Tailwind CSS, React Router, Vitest, ESLint |
 | Infraestrutura | Docker na máquina local, Vercel e Render em produção |
 
-Mais detalhes em [Back-end](Back-end) e [Front-end](Front-end).
+Mais detalhes em [Back-end](Back‐end) e [Front-end](Front‐end).
 
 ## Branches
 
@@ -51,4 +51,4 @@ O GitHub roda o lint, os testes e o SonarCloud em todo PR.
 
 ## Testes
 
-Toda mudança vem com testes. Veja [Testes do Back-end](Testes-do-Back-end) e [Testes do Front-end](Testes-do-Front-end).
+Toda mudança vem com testes. Veja [Testes do Back-end](Testes-do-Back‐end) e [Testes do Front-end](Testes-do-Front‐end).
