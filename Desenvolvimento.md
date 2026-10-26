@@ -41,14 +41,4 @@ Um **Pull Request**, ou PR, pede para juntar a sua branch na `dev`.
 3. Cite a issue na descrição.
 4. Mantenha o PR pequeno, um por problema.
 
-O GitHub roda o lint, os testes e o SonarCloud em todo PR.
-
-## Estilo
-
-- O Ruff e o ESLint definem o estilo. Se o `make lint` passa, está certo.
-- Comentários explicam **por que** algo foi feito, não o que o código faz.
-- Não deixe código comentado.
-
-## Testes
-
-Toda mudança vem com testes. Veja [Testes do Back-end](Testes-do-Back‐end) e [Testes do Front-end](Testes-do-Front‐end).
+O GitHub roda o lint, os testes e o SonarCloud em todo PR, o PR só será aceito quando todos eles derem sinal verde.
