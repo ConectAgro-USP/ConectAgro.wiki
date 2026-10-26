@@ -1,46 +1,34 @@
 # Serviços Externos
 
-O ConectAgro usa alguns serviços de fora. Uns você só precisa conhecer; para outros, vai precisar de acesso. Nesse caso, peça para alguém do time.
+Peça ao time o acesso aos serviços que precisar.
 
-## Para trabalhar no dia a dia
+## Dia a dia
 
-**GitHub**
+- **GitHub** guarda o código, as issues e esta Wiki, e roda o CI e o deploy. Peça para entrar na organização [ConectAgro-USP](https://github.com/ConectAgro-USP).
+- **Trello** guarda as user stories. Peça o convite para o quadro.
 
-Onde ficam o código, as issues, os Pull Requests e esta Wiki. O GitHub também roda as verificações automáticas e o deploy (veja [Deploy e CI](Deploy-e-CI)).
-Acesso: peça para ser adicionado à organização [ConectAgro-USP](https://github.com/ConectAgro-USP).
+## Login com Google
 
-**Trello**
+O botão *Continuar com Google* usa credenciais OAuth do [Google Cloud Console](https://console.cloud.google.com/apis/credentials). Cada pessoa cria as suas, como explicado no [Setup](Setup#2-login-com-google).
 
-Onde ficam registradas as user stories. As issues do GitHub trazem o link do card do Trello no *Contexto adicional*.
-Acesso: peça o convite para o quadro.
+## APIs públicas
 
-## Login
+O back-end usa três APIs gratuitas, sem chave, por meio dos [connectors](Back-end#connectors).
 
-**Google OAuth (Google Cloud Console)**
-
-É o que faz funcionar o botão *"Continuar com Google"*. Para usar esse login na sua máquina, você precisa criar as suas próprias credenciais no [Google Cloud Console](https://console.cloud.google.com/apis/credentials). O passo a passo está no [Setup](Setup#2-credenciais-do-google).
-
-## APIs públicas usadas pelo back-end
-
-Essas três não precisam de conta nem de chave. O back-end conversa com elas pelos *connectors*, em `server/src/connectors` (veja [Back-end](Back-end#connectors)).
-
-| Serviço | Para que usamos |
+| Serviço | Uso |
 |---|---|
-| [BrasilAPI](https://brasilapi.com.br) | Descobrir o endereço e as coordenadas de um CEP |
-| [OSRM](https://project-osrm.org) | Calcular a distância e o tempo de carro entre dois pontos |
-| [CNPJá](https://cnpja.com) | Confirmar se o CNPJ do prédio existe e está ativo |
+| [BrasilAPI](https://brasilapi.com.br) | Endereço e coordenadas de um CEP |
+| [OSRM](https://project-osrm.org) | Distância de carro entre dois pontos |
+| [CNPJá](https://cnpja.com) | Situação do CNPJ do prédio |
 
-Dois cuidados com essas APIs:
+Para muitos CEPs, a BrasilAPI devolve o centro da cidade, então a distância é aproximada. A CNPJá tem limite de consultas.
 
-- Para muitos CEPs, a BrasilAPI devolve as coordenadas do centro da cidade, e não da rua. Então a distância calculada é uma aproximação.
-- A CNPJá tem limite de consultas. Se o limite estourar, a consulta falha. Se o serviço estiver fora do ar, o cadastro continua, mas com um aviso.
+## Produção
 
-## Produção e qualidade
-
-| Serviço | Para que serve |
+| Serviço | Uso |
 |---|---|
-| [Vercel](https://vercel.com) | Onde o front-end (o site) fica no ar |
-| [Render](https://render.com) | Onde o back-end (a API) fica no ar |
-| [SonarCloud](https://sonarcloud.io) | Analisa a qualidade do código e a cobertura dos testes a cada PR |
+| [Vercel](https://vercel.com) | Hospeda o front-end |
+| [Render](https://render.com) | Hospeda o back-end |
+| [SonarCloud](https://sonarcloud.io) | Mede a qualidade do código a cada PR |
 
-O GitHub faz o deploy na Vercel e no Render sozinho, então no dia a dia você não precisa entrar neles. Os detalhes estão em [Deploy e CI](Deploy-e-CI).
+O deploy é automático, então no dia a dia não é preciso entrar nesses serviços. Veja [Deploy e CI](Deploy-e-CI).
