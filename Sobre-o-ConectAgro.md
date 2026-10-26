@@ -31,11 +31,3 @@ As funcionalidades estão divididas em cinco milestones no GitHub.
 | `Descoberta de Produtos (Comprador)` | Catálogo, busca e filtros |
 | `Gestão do Prédio (Síndico)` | Pedidos do prédio e histórico de compras |
 | `Compra e Comunicação (Comprador : Agricultor)` | Compras, vendas, avaliações e WhatsApp |
-
-## User stories
-
-Cada funcionalidade grande é uma **user story**, escrita do ponto de vista de quem usa. Por exemplo, *Como síndico, gostaria de ver as necessidades do meu prédio*. Todas têm a label **User Story**.
-
-## Situação atual
-
-Na branch `dev` já existem o login, as tabelas principais do banco, a validação de telefone e CNPJ, o cálculo de distância entre CEPs e o deploy automático. As telas de cada user story estão em construção. O andamento fica na aba [Milestones](https://github.com/ConectAgro-USP/ConectAgro/milestones).
