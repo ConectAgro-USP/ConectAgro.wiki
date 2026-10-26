@@ -25,11 +25,3 @@ def test_register(client: TestClient):
 
     assert response.status_code == status.HTTP_201_CREATED
 ```
-
-## Boas práticas
-
-- Teste o caso que dá certo e os casos de erro.
-- Um teste verifica uma coisa só, e o nome diz qual.
-- Para regras de negócio, teste o service direto.
-
-Os testes também rodam em todo PR, como explicado em [Deploy e CI](Deploy-e-CI).
