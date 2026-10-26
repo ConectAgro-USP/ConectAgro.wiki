@@ -1,11 +1,6 @@
 # Serviços Externos
 
-Peça ao time o acesso aos serviços que precisar.
-
-## Dia a dia
-
-- **GitHub** guarda o código, as issues e esta Wiki, e roda o CI e o deploy. Peça para entrar na organização [ConectAgro-USP](https://github.com/ConectAgro-USP).
-- **Trello** guarda as user stories. Peça o convite para o quadro.
+Em concordância com o solicitado no enunciado original da tarefa que deu origem a este projeto, fazemos uso de diversos serviços já prontos, em especial, de APIs públicas e gratuitas para a implementação deste projeto como listado a seguir.
 
 ## Login com Google
 
