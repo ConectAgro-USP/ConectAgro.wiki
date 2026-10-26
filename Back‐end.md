@@ -65,4 +65,4 @@ O `core/config.py` lê as configurações. Na sua máquina, elas vêm do `.env`.
 2. Gere a [migration](Banco-de-Dados#migrations).
 3. Escreva o repository e o service.
 4. Crie a rota, receba o service por `api/deps.py` e registre a rota em `api/routes/__init__.py`.
-5. Escreva os [testes](Testes-do-Back-end).
+5. Escreva os [testes](Testes-do-Back‐end).
