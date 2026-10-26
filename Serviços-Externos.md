@@ -13,7 +13,7 @@ O botão *Continuar com Google* usa credenciais OAuth do [Google Cloud Console](
 
 ## APIs públicas
 
-O back-end usa três APIs gratuitas, sem chave, por meio dos [connectors](Back-end#connectors).
+O back-end usa três APIs gratuitas, sem chave, por meio dos [connectors](Back‐end#connectors).
 
 | Serviço | Uso |
 |---|---|
