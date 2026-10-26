@@ -19,15 +19,3 @@ Todo mundo cria uma conta comum, com e-mail e senha ou com Google, e depois esco
 3. O síndico vê as quantidades somadas e fecha a compra com a data de entrega.
 4. Cada agricultor entrega a sua parte e marca como **Entregue** ou **Cancelada**.
 5. Depois da entrega, síndico e moradores podem avaliar o agricultor.
-
-## Milestones
-
-As funcionalidades estão divididas em cinco milestones no GitHub.
-
-| Milestone | Assunto |
-|---|---|
-| `Autenticação e Login` | Conta, login e escolha do perfil |
-| `Gestão de Produtos (Agricultor)` | Cadastro dos produtos |
-| `Descoberta de Produtos (Comprador)` | Catálogo, busca e filtros |
-| `Gestão do Prédio (Síndico)` | Pedidos do prédio e histórico de compras |
-| `Compra e Comunicação (Comprador : Agricultor)` | Compras, vendas, avaliações e WhatsApp |
