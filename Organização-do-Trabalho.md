@@ -39,9 +39,3 @@ User stories são do tipo **Feature** e sub-issues são do tipo **Task**. As dua
 | `status: Resolvido` | Pronta |
 | `status: Duplicado` | Já existe outra igual |
 | `status: Rejeitado` | Não vai ser feita |
-
-Tarefas já nascem como **Pendente**. Atualize o status ao começar e ao terminar, assim ninguém faz o mesmo trabalho duas vezes.
-
-## Bloqueios
-
-Se uma issue depende de outra, ela aparece como **Blocked**. O *Contexto adicional* diz de qual issue ela depende.
