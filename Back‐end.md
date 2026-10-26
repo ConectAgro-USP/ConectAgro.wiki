@@ -18,19 +18,6 @@ O código em `server/src` é dividido por responsabilidade.
 
 A rota chama o service, que chama o repository. Quando algo dá errado, o service lança um erro de `services/exceptions.py` e a rota devolve o código HTTP certo.
 
-## Rotas
-
-| Rota | O que faz |
-|---|---|
-| `GET /api/health` | Diz se a API está no ar |
-| `POST /api/auth/register` | Cria uma conta, sem fazer login |
-| `POST /api/auth/login` | Login com e-mail e senha |
-| `GET /api/auth/login/google` | Login com Google |
-| `GET /api/auth/me` | Devolve o usuário logado |
-| `POST /api/auth/logout` | Sai da conta |
-
-`GET` busca dados e `POST` envia dados. Com o back-end rodando em modo `dev`, a lista completa das rotas fica em `http://localhost:8000/docs`.
-
 ## Autenticação
 
 Depois do login, o back-end guarda um **token JWT** num cookie chamado `access_token`. O token identifica o usuário e vale por 7 dias. As senhas são salvas apenas como hash Argon2, nunca como texto.
@@ -65,4 +52,3 @@ O `core/config.py` lê as configurações. Na sua máquina, elas vêm do `.env`.
 2. Gere a [migration](Banco-de-Dados#migrations).
 3. Escreva o repository e o service.
 4. Crie a rota, receba o service por `api/deps.py` e registre a rota em `api/routes/__init__.py`.
-5. Escreva os [testes](Testes-do-Back‐end).
