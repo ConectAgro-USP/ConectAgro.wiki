@@ -45,16 +45,3 @@ Tarefas já nascem como **Pendente**. Atualize o status ao começar e ao termina
 ## Bloqueios
 
 Se uma issue depende de outra, ela aparece como **Blocked**. O *Contexto adicional* diz de qual issue ela depende.
-
-## Trello
-
-As user stories também estão no Trello. Cada issue tem o link do card no *Contexto adicional*.
-
-## Do começo ao fim
-
-1. Pegue uma issue **Pendente** e sem bloqueio e mude para **Em progresso**.
-2. Crie uma branch a partir da `dev`, como explicado em [Desenvolvimento](Desenvolvimento#branches).
-3. Faça commits pequenos.
-4. Rode `make lint` e `make test`.
-5. Abra um Pull Request para a `dev` citando a issue.
-6. Depois do merge, mude para **Resolvido**.
