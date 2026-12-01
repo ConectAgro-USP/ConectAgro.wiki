@@ -37,7 +37,6 @@ Só os connectors chamam as APIs públicas, e só os services usam os connectors
 | Connector | Uso |
 |---|---|
 | `BrasilApiConnector` | Endereço e coordenadas de um CEP |
-| `OsrmConnector` | Distância entre dois pontos |
 | `CnpjaConnector` | Dados de um CNPJ |
 
 O `DistanceService` calcula a distância entre dois CEPs e o `CnpjService` valida o CNPJ, inclusive o novo CNPJ com letras. Se a API externa falhar ou passar de 5 segundos, o connector lança `ExternalServiceError`.
