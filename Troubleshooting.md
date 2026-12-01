@@ -46,16 +46,6 @@ A CNPJá aceita só 5 consultas por minuto por IP. Espere um minuto e tente de n
 
 A BrasilAPI não tem as coordenadas desse CEP. Use um CEP próximo, como o de uma rua vizinha.
 
-## Agricultor fora da busca por distância
-
-Agricultores cadastrados antes das coordenadas ficam fora da busca por raio. Rode este comando uma vez, de dentro da pasta `server`, com o `DATABASE_URL` do banco a corrigir.
-
-```bash
-python -m src.scripts.backfill_coordinates
-```
-
-Se algum CEP não tiver coordenadas, o perfil aparece no resumo para ser corrigido na mão.
-
 ## A etapa `migrations` do CI falha com os testes passando
 
 Os testes usam SQLite e essa etapa usa PostgreSQL. Rode `make migrate` para ver o erro no seu banco.
