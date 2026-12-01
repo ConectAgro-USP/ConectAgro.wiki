@@ -47,9 +47,7 @@ def test_sign_up_creates_the_account(world, phone):
         assert user.email == "ana.lima@example.com"
 ```
 
-## Como escolher os casos
-
-Cada caso nasce de uma técnica.
+## Técnicas de testes
 
 | Técnica | Exemplo |
 |---|---|
