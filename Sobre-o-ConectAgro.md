@@ -24,9 +24,11 @@ Depois surgiu o **síndico**, que junta os pedidos do prédio e compra em nome d
 - **Morador**, chamado de `Buyer` no código, pede para entrar num prédio e escolhe no catálogo o que quer comprar.
 - **Visitante** é quem ainda não entrou na conta. Ele já vê o catálogo e a página de cada produto.
 
-Todo mundo cria uma conta comum, com e-mail e senha ou com Google, e depois escolhe o seu perfil. O morador só usa o site depois que o síndico aprova a entrada dele no prédio.
+Todo mundo cria uma conta comum, com e-mail e senha ou com Google, e depois escolhe o seu perfil. 
 
-## Como uma compra acontece
+O morador só usa o site depois que o síndico aprova a entrada dele no prédio.
+
+## Jornada de compra
 
 1. O agricultor cadastra os produtos.
 2. Os moradores registram interesse nos produtos que querem.
@@ -53,19 +55,12 @@ As dúvidas sobre um produto vão pelo WhatsApp. O morador fala com o síndico, 
 
 ## O projeto
 
-O ConectAgro nasceu como projeto da disciplina MAC0332, Engenharia de Software, do IME-USP. O professor é o Pedro Henrique Dias Valle, e o time tem cinco pessoas.
+O ConectAgro nasceu como projeto da disciplina MAC0332, Engenharia de Software, do IME-USP, sob orientação do professor Pedro Henrique Dias Valle.
+
+Este projeto foi desenvolvido pela equipe abaixo:
 
 - João Viktor Souza Almeida
 - João Pedro Calenzani Marinho
 - Lucas Daniel da Costa Rabaquim
 - Pedro Ribeiro Santana
 - Matheus Silveira Feitosa
-
-O trabalho foi entregue em quatro relatórios, um por etapa.
-
-| Entrega | Assunto |
-|---|---|
-| 1 | Problema, personas e plano do projeto |
-| 2 | Requisitos e protótipos das telas |
-| 3 | Implementação e testes |
-| 4 | Relatório final |
