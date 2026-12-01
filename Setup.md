@@ -40,7 +40,7 @@ Nunca faça commit do `.env`.
 
 ## 2. Login com Google
 
-Só é necessário para usar o botão *Continuar com Google*.
+Só é necessário para usar os botões do Google.
 
 1. No [Google Cloud Console](https://console.cloud.google.com/apis/credentials), crie um projeto e configure a *OAuth consent screen*. Escolha *External* e adicione o seu e-mail em *Test users*.
 2. Crie um **OAuth 2.0 Client ID** do tipo **Web application**.
@@ -87,12 +87,17 @@ O `venv` cria um ambiente só com as bibliotecas do projeto, o `alembic` atualiz
 |---|---|
 | `make up` | Sobe tudo no Docker |
 | `make down` | Derruba os containers |
+| `make build` | Só gera a imagem, sem recriar os containers |
+| `make logs` | Acompanha os logs dos containers |
 | `make migrate` | Atualiza o banco |
 | `make makemigration m="msg"` | Cria uma migration |
+| `make server-shell` | Abre o terminal do container do back-end |
 | `make db-shell` | Abre o terminal do banco |
-| `make lint` | Confere o estilo do código |
-| `make test` | Roda todos os testes |
+| `make lint` | Confere o estilo e os tipos do código |
+| `make test` | Roda todos os testes e mede a cobertura |
+| `make dev-server` | Liga o back-end no modo de desenvolvimento |
+| `make dev-web` | Liga o front-end no modo de desenvolvimento |
 
-Antes de `make lint` e `make test`, ative o ambiente com `source server/.venv/bin/activate`.
+Antes de `make lint`, `make test` e `make dev-server`, ative o ambiente com `source server/.venv/bin/activate`.
 
 Se der algum erro, veja o [Troubleshooting](Troubleshooting).
