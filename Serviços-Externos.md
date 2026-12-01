@@ -8,12 +8,11 @@ O botão *Continuar com Google* usa credenciais OAuth do [Google Cloud Console](
 
 ## APIs públicas
 
-O back-end usa três APIs gratuitas, sem chave, por meio dos [connectors](Back‐end#connectors).
+O back-end usa duas APIs gratuitas, sem chave, por meio dos [connectors](Back‐end#connectors).
 
 | Serviço | Uso |
 |---|---|
 | [BrasilAPI](https://brasilapi.com.br) | Endereço e coordenadas de um CEP |
-| [OSRM](https://project-osrm.org) | Distância de carro entre dois pontos |
 | [CNPJá](https://cnpja.com) | Situação do CNPJ do prédio |
 
 Para muitos CEPs, a BrasilAPI devolve o centro da cidade, então a distância é aproximada. 
