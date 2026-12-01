@@ -29,3 +29,37 @@ Algum model mudou sem migration. Rode `make makemigration m="descrição"`.
 ## O front-end não muda no `make up`
 
 O `make up` usa uma cópia pronta do site. Para programar, use o modo de desenvolvimento do [Setup](Setup#4-modo-de-desenvolvimento).
+
+## O site demora para abrir
+
+No plano grátis, o Render desliga a API depois de 15 minutos sem uso. O primeiro acesso depois disso leva cerca de 2 minutos. Espere e recarregue a página.
+
+## `Muitas tentativas. Tente novamente mais tarde`
+
+Algum limite de tentativas foi atingido, como o de 5 senhas erradas em 15 minutos. Espere alguns minutos. Na sua máquina, reiniciar o back-end zera os limites.
+
+## `Não foi possível consultar o CNPJ agora`
+
+A CNPJá aceita só 5 consultas por minuto por IP. Espere um minuto e tente de novo.
+
+## `Não conseguimos localizar este CEP no mapa`
+
+A BrasilAPI não tem as coordenadas desse CEP. Use um CEP próximo, como o de uma rua vizinha.
+
+## Agricultor fora da busca por distância
+
+Agricultores cadastrados antes das coordenadas ficam fora da busca por raio. Rode este comando uma vez, de dentro da pasta `server`, com o `DATABASE_URL` do banco a corrigir.
+
+```bash
+python -m src.scripts.backfill_coordinates
+```
+
+Se algum CEP não tiver coordenadas, o perfil aparece no resumo para ser corrigido na mão.
+
+## A etapa `migrations` do CI falha com os testes passando
+
+Os testes usam SQLite e essa etapa usa PostgreSQL. Rode `make migrate` para ver o erro no seu banco.
+
+## O deploy falha esperando a API
+
+O `deploy.yml` espera até 20 minutos o `/api/health` responder com o commit novo. Veja os logs no painel do Render para saber por que a API não subiu.
